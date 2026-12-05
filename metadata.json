@@ -1,0 +1,6 @@
+{
+  "name": "FLYPOOL",
+  "description": "Flight-Based Airport Ride-Sharing Platform. Land Together. Ride Together. Pay Less.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
